@@ -4,6 +4,12 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "shivsagar-enterprise",
 	"compatibility_date": "2026-11-01",
+	// Serve the site on the client's domain. DNS for shivsagarenterprise.com is on Cloudflare (proxied records),
+	// so these routes send every request for the domain and www to this Worker instead of the old server.
+	"routes": [
+		{ "pattern": "shivsagarenterprise.com/*", "zone_name": "shivsagarenterprise.com" },
+		{ "pattern": "www.shivsagarenterprise.com/*", "zone_name": "shivsagarenterprise.com" }
+	],
 	"assets": {
 		"directory": "./dist",
 		// Unknown pages get dist/404.html with a real 404 status.

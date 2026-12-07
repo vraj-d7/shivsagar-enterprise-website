@@ -79,7 +79,7 @@ Shiv Sagar Enterprise reserves the right to update or amend these Terms and Cond
 For any inquiries or concerns regarding these terms, please contact us:
 
 **Shiv Sagar Enterprise**  
-📍 GIDC, V.U. Nagar, Anand, Gujarat, India  
+📍 I-43, GIDC, V.U. Nagar, Anand, Gujarat, India  
 📞 +91 98253 29102  
 ✉️ nvpatel48@yahoo.com
 

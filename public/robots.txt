@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shivsagar-enterprise.vraj-d7.workers.dev/sitemap-index.xml
+Sitemap: https://shivsagarenterprise.com/sitemap-index.xml

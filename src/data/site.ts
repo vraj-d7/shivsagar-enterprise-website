@@ -12,9 +12,9 @@ export const site = {
 	phoneHref: 'tel:+919825329102',
 	whatsappHref: 'https://wa.me/919825329102',
 	email: 'nvpatel48@yahoo.com',
-	// CONFIRM: the old contact page says GIDC V.U. Nagar, Anand, but its about page, injection moulding
-	// page and terms say the factory is in Ankleshwar. Using the contact-page address until confirmed.
-	address: 'GIDC, V.U. Nagar, Anand, Gujarat',
+	// Address as shown in the old site's header. (Some old pages and blog posts mention Ankleshwar; the
+	// header and contact page both give this Anand address, so that's what the site uses.)
+	address: 'I-43, GIDC, V.U. Nagar, Anand, Gujarat',
 	mapHref: 'https://www.google.com/maps/search/?api=1&query=GIDC+V.U.+Nagar+Anand+Gujarat',
 };
 

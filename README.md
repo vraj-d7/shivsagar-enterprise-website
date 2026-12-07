@@ -1,6 +1,6 @@
 # Shiv Sagar Enterprise website
 
-**Live (preview address):** https://shivsagar-enterprise.vraj-d7.workers.dev
+**Live:** https://shivsagarenterprise.com (DNS on Cloudflare; the domain is still registered at GoDaddy, in the client's account)
 
 Redesign and rebuild of [shivsagarenterprise.com](https://shivsagarenterprise.com): plastic injection moulding and rubber moulded parts, Gujarat. Built with [Astro](https://astro.build) and served from Cloudflare. All the content of the old WordPress site has been carried over (Nov 2026).
 
@@ -57,7 +57,7 @@ There's no server. Pressing **Send enquiry** opens the visitor's email app with 
 
 Search the code for `CONFIRM`:
 
-- **Factory location.** The old contact page says GIDC V.U. Nagar, Anand. The about page, injection moulding page, terms (court jurisdiction) and several blog posts say Ankleshwar, and one post also mentions Ahmedabad. The site currently shows the Anand address.
+- **Factory location.** Settled: the site uses I-43, GIDC, V.U. Nagar, Anand, as in the old site's header and contact page. Some old blog posts and the terms (court jurisdiction) still say Ankleshwar; ask the owner whether those should change.
 - **Client count.** The old site says 100+ on the home and about pages but 450+ on the services page. Using 100+.
 - **Bakelite products.** Added on request; not on the old site. Confirm the parts list (switch & socket parts, terminal blocks, handles & knobs, insulators) and send a real photo to replace `src/assets/industries/bakelite.jpg`.
 - **Testimonials.** Three quotes (Rajesh Mehta, Sneha Kulkarni, Dinesh Iyer). Make sure these are real customers who agreed to be quoted.
