@@ -39,12 +39,9 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 					</div>
 					<ul class="grid">
 						{g.items.map((p) => (
-							<li class="card" data-search={`${p.name} ${p.desc} ${p.usedIn} ${g.name}`.toLowerCase()}>
+							<li class="card" data-search={`${p.name} ${p.desc} ${g.name}`.toLowerCase()}>
 								<h3>{p.name}</h3>
 								<p class="desc">{p.desc}</p>
-								<dl>
-									<div><dt>Used in</dt><dd>{p.usedIn}</dd></div>
-								</dl>
 								<a class="ask" href={quoteHref(p.name)}>Ask for a quote <Icon name="arrow" size={15} stroke={2.4} /></a>
 							</li>
 						))}
@@ -142,9 +139,6 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 	.card:hover { border-color: var(--blue); box-shadow: 0 20px 36px -28px rgba(15,42,74,.45); }
 	.card h3 { font-size: 17px; line-height: 1.25; }
 	.desc { color: var(--ink-2); font-size: 14.5px; margin: 8px 0 14px; flex: 1; }
-	dl { margin: 0; display: grid; gap: 10px; font-size: 13.5px; }
-	dt { font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
-	dd { margin: 0; color: var(--ink); }
 	.ask { display: inline-flex; gap: 6px; align-items: center; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line); font-weight: 700; font-size: 14px; color: var(--blue); }
 	.ask:hover { gap: 10px; }
 	.empty { background: var(--paper); border: 1px dashed var(--line); border-radius: var(--radius); padding: 28px; color: var(--ink-2); text-align: center; }
