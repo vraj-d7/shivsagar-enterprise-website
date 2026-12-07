@@ -17,7 +17,7 @@
 	--rubber: #b45309;
 	--radius: 16px;
 	--max: 1200px;
-	--font: 'Plus Jakarta Sans', system-ui, sans-serif;
+	--font: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, sans-serif;
 	--mono: 'Space Mono', ui-monospace, monospace;
 }
 
@@ -178,3 +178,6 @@ h2 { font-size: clamp(30px, 4.2vw, 48px); margin-top: 12px; }
 /* Alternating section background (white band) */
 .tone-paper { background: var(--paper); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .tone-paper .why { background: var(--bg); }
+
+/* <Picture> wraps each photo in a <picture> element; let it be layout-transparent so the img styles above apply as before. */
+picture { display: contents; }

@@ -1,11 +1,11 @@
 ---
-import { Image } from 'astro:assets';
+import { Picture } from 'astro:assets';
 import { excerpt, fmtDate, type Post } from '../data/blog';
 interface Props { post: Post }
 const { post } = Astro.props;
 ---
 <a class="post reveal" href={`/blog/${post.id}/`}>
-	{post.data.image && <Image src={post.data.image} alt="" widths={[400, 700]} sizes="(max-width: 700px) 100vw, 380px" loading="lazy" />}
+	{post.data.image && <Picture formats={['avif', 'webp']} quality={50} src={post.data.image} alt="" widths={[400, 700]} sizes="(max-width: 700px) 100vw, 380px" loading="lazy" />}
 	<div class="pb">
 		<span class="cat">{post.data.category}</span>
 		<h3>{post.data.title}</h3>

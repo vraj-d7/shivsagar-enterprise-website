@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { Picture } from 'astro:assets';
 import { render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import PostCard from '../../components/PostCard.astro';
@@ -26,7 +26,7 @@ const more = posts.filter((p) => p.id !== post.id).sort((a, b) => Number(b.data.
 			</div>
 		</header>
 		<div class="wrap narrow body-wrap">
-			{post.data.image && <Image class="cover" src={post.data.image} alt="" widths={[700, 1100]} sizes="(max-width: 860px) 100vw, 820px" />}
+			{post.data.image && <Picture formats={['avif', 'webp']} quality={50} class="cover" src={post.data.image} alt="" widths={[700, 1100]} sizes="(max-width: 860px) 100vw, 820px" />}
 			<div class="prose"><Content /></div>
 			<div class="cta">
 				<div><b>Have a part in mind?</b><span>Send us a drawing or sample and we'll come back with a quote.</span></div>
