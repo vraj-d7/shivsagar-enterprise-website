@@ -17,6 +17,7 @@ Redesign and rebuild of [shivsagarenterprise.com](https://shivsagarenterprise.co
 | Blog + 9 posts | `src/pages/blog/` + `src/content/blog/*.md` | `/blog/`, `/2025/06/…/` |
 | Contact | `src/pages/contact.astro` | `/contact-us/` |
 | Terms | `src/pages/terms.astro` + `src/content/terms.md` | `/terms-and-conditions/` |
+| Privacy policy | `src/pages/privacy.astro` + `src/content/privacy.md` | (new) |
 | 404 | `src/pages/404.astro` | |
 
 Every old URL redirects to its new page (`public/_redirects`), so existing Google results and bookmarks keep working.

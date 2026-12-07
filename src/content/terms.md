@@ -60,7 +60,7 @@ All drawings, designs, molds, and technical documentation developed during the c
 
 ### 9\. **Privacy**
 
-We respect client confidentiality and ensure that all personal, technical, and business information shared with us is protected and used only for operational or contractual purposes.
+We respect client confidentiality and ensure that all personal, technical, and business information shared with us is protected and used only for operational or contractual purposes, as described in our [Privacy Policy](/privacy/).
 
 * * *
 
