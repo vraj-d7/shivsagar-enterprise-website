@@ -8,8 +8,6 @@ export const categories: Category[] = [
 	{ id: 'motor', name: 'Motor components', blurb: 'Plastic parts that keep AC/DC motors cool, insulated and protected.' },
 	{ id: 'pump', name: 'Pump & valve parts', blurb: 'Wear- and corrosion-resistant parts for pumps, valves and fluid handling.' },
 	{ id: 'conveyor', name: 'Conveyor parts', blurb: 'Light, quiet, corrosion-resistant parts for material handling.' },
-	{ id: 'food', name: 'Dairy & food parts', blurb: 'Food-grade parts that are easy to clean and safe for contact.' },
-	{ id: 'chemical', name: 'Chemical-resistant parts', blurb: 'Parts that stand up to acids, solvents and high temperatures.' },
 	{ id: 'engineering', name: 'Engineering & automotive', blurb: 'Knobs, clips, covers and custom parts for machines and vehicles.' },
 ];
 
@@ -37,18 +35,6 @@ export const products: Product[] = [
 	{ name: 'Nylon idler rollers', category: 'conveyor', desc: 'Tough, wear-resistant rollers for heavier conveyor duty.' },
 	{ name: 'Conveyor guides', category: 'conveyor', desc: 'Low-friction guides that keep products on line, including bottling and packaging lines.' },
 	{ name: 'Wear strips', category: 'conveyor', desc: 'Low-friction, low-noise strips that protect conveyor frames and chains.' },
-
-	// Dairy & food parts
-	{ name: 'Dairy equipment fittings', category: 'food', desc: 'Hygienic plastic fittings with smooth surfaces that are easy to clean.' },
-	{ name: 'Milking machine parts', category: 'food', desc: 'Durable, non-toxic parts for milking equipment, made from food-contact materials.' },
-	{ name: 'Bottle crates', category: 'food', desc: 'Strong, washable crates for handling bottles in dairy and beverage plants.' },
-	{ name: 'Filling & capping machine parts', category: 'food', desc: 'Custom plastic components for filling and capping machines.' },
-
-	// Chemical-resistant parts
-	{ name: 'Acid-resistant impellers', category: 'chemical', desc: 'Impellers for pumps that move acids and corrosive fluids.' },
-	{ name: 'Valve bodies', category: 'chemical', desc: 'Chemical-resistant valve bodies for harsh process conditions.' },
-	{ name: 'Pipe fittings', category: 'chemical', desc: 'Fittings that tolerate harsh chemicals and high temperatures.' },
-	{ name: 'Encapsulation parts', category: 'chemical', desc: 'Moulded parts that enclose and protect components in corrosive environments.' },
 
 
 	// Engineering & automotive

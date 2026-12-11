@@ -16,7 +16,7 @@ import heroPhoto from '../assets/home/hero-moulding.jpg';
 import servicePhoto from '../assets/home/service-mould.jpg';
 
 // Photo used for each product category card (files in src/assets/industries/).
-const catPhoto: Record<string, string> = { motor: 'motors', pump: 'pumps', conveyor: 'conveyors', food: 'dairy', chemical: 'chemical', engineering: 'automotive' };
+const catPhoto: Record<string, string> = { motor: 'motors', pump: 'pumps', conveyor: 'conveyors', engineering: 'automotive' };
 const productCats = categories.map((c) => ({ ...c, items: products.filter((p) => p.category === c.id) }));
 ---
 <Layout>
@@ -60,7 +60,7 @@ const productCats = categories.map((c) => ({ ...c, items: products.filter((p) =>
 				<div>
 					<span class="eyebrow">What we make</span>
 					<h2>Our product range</h2>
-					<p class="lede">Plastic and rubber parts for motors, pumps, conveyors, dairy, chemical and engineering applications — each made to your drawing or sample.</p>
+					<p class="lede">Plastic and rubber parts for motors, pumps, conveyors and engineering applications — each made to your drawing or sample.</p>
 				</div>
 				<a href="/products/" class="btn btn-line">All {products.length} products <Icon name="arrow" stroke={2.4} /></a>
 			</div>
@@ -175,8 +175,8 @@ const productCats = categories.map((c) => ({ ...c, items: products.filter((p) =>
 	.cat li { display: flex; gap: 8px; align-items: center; }
 	.cat li::before { content: ""; width: 6px; height: 6px; border-radius: 2px; background: var(--blue); flex: none; }
 	.more { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; font-size: 14px; color: var(--blue); }
-	/* Custom card fills the rest of the last row: 6 categories + this = 8 cells at 4 columns. */
-	.cat-custom { grid-column: span 2; }
+	/* Four categories fill one row of four; the custom card runs full width below (or fills the last row on narrower grids). */
+	.cat-custom { grid-column: 1 / -1; }
 	.cat-custom { background: var(--navy); border-color: var(--navy); color: var(--on-navy-2); justify-content: center; }
 	.cat-custom .eyebrow { color: var(--amber); }
 	.cat-custom h3 { color: #fff; font-size: 22px; margin-top: 10px; }
@@ -195,10 +195,11 @@ const productCats = categories.map((c) => ({ ...c, items: products.filter((p) =>
 	.checklist a:hover { color: var(--blue); }
 	.checklist :global(svg) { color: var(--blue); flex: none; }
 
-	@media (max-width: 1150px) { .cat-grid { grid-template-columns: repeat(3, 1fr); } .cat-custom { grid-column: 1 / -1; } }
+	@media (max-width: 1150px) { .cat-grid { grid-template-columns: repeat(3, 1fr); } .cat-custom { grid-column: span 2; } }
 	@media (max-width: 1050px) { .hero-grid, .svc-split { grid-template-columns: 1fr; } .svc-split { gap: 32px; } }
 	@media (max-width: 860px) {
 		.cat-grid { grid-template-columns: 1fr 1fr; }
+		.cat-custom { grid-column: 1 / -1; }
 		.hs, .hs:first-child { padding: 22px 14px; }
 		.hs:first-child { padding-left: 0; }
 	}
