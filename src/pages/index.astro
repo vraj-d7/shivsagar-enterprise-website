@@ -1,12 +1,11 @@
 ---
 // Home page. Section order follows the atcrubbers.com home page:
-// hero → what we make → why choose us → services & support → industries → testimonials → CTA → footer.
+// hero → what we make → why choose us → services & support → industries → CTA → footer.
 import Layout from '../layouts/Layout.astro';
 import Icon from '../components/Icon.astro';
 import IndustryArt from '../components/IndustryArt.astro';
 import IndustryTabs from '../components/IndustryTabs.astro';
 import Why from '../components/Why.astro';
-import Testimonials from '../components/Testimonials.astro';
 import Enquiry from '../components/Enquiry.astro';
 import { site, stats } from '../data/site';
 import { services } from '../data/services';
@@ -126,8 +125,7 @@ const productCats = categories.map((c) => ({ ...c, items: products.filter((p) =>
 		</div>
 	</section>
 
-	<!-- CLIENT TESTIMONIALS -->
-	<Testimonials tone="plain" />
+	<div style="height:100px" aria-hidden="true"></div>
 
 	<!-- CTA -->
 	<Enquiry heading="Get your free custom moulding quote." />
