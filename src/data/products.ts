@@ -7,7 +7,7 @@ export type Category = { id: string; name: string; blurb: string };
 export const categories: Category[] = [
 	{ id: 'motor', name: 'AC/DC motors & pump valve parts', blurb: 'Insulating motor parts, and wear- and corrosion-resistant parts for pumps and valves.' },
 	{ id: 'conveyor', name: 'Conveyor parts', blurb: 'Light, quiet, corrosion-resistant parts for material handling.' },
-	{ id: 'engineering', name: 'Engineering & automotive', blurb: 'Knobs, clips, covers and custom parts for machines and vehicles.' },
+	{ id: 'engineering', name: 'Moulded insert parts', blurb: 'Knobs, clips, covers and custom parts for machines and vehicles.' },
 	{ id: 'dmc', name: 'DMC/BMC articles', blurb: 'Heat-resistant, electrically insulating parts in dough and bulk moulding compounds.' },
 	{ id: 'bakelite', name: 'Bakelite articles', blurb: 'Rigid, heat-resistant parts that insulate well and keep their shape.' },
 ];
@@ -35,7 +35,7 @@ export const products: Product[] = [
 	{ name: 'Conveyor guides', category: 'conveyor', desc: 'Low-friction guides that keep products on line, including bottling and packaging lines.' },
 	{ name: 'Wear strips', category: 'conveyor', desc: 'Low-friction, low-noise strips that protect conveyor frames and chains.' },
 
-	// Engineering & automotive
+	// Moulded insert parts
 	{ name: 'Plastic knobs', category: 'engineering', desc: 'Precision knobs with a good finish for machines and equipment.' },
 	{ name: 'Clips', category: 'engineering', desc: 'Durable plastic clips that hold their grip under demanding conditions.' },
 	{ name: 'Housing covers', category: 'engineering', desc: 'Functional covers and housings moulded to your design.' },
