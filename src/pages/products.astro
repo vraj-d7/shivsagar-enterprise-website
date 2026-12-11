@@ -97,7 +97,7 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 	}));
 	search.addEventListener('input', apply);
 
-	// Open a category from the URL, e.g. /products/#pump, on load and when the hash changes.
+	// Open a category from the URL, e.g. /products/#motor, on load and when the hash changes.
 	const openFromHash = () => {
 		const chip = chips.find((b) => b.dataset.cat && b.dataset.cat === location.hash.slice(1));
 		if (!chip) return false;

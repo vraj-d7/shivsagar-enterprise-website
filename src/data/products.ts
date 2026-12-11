@@ -5,8 +5,7 @@
 export type Category = { id: string; name: string; blurb: string };
 
 export const categories: Category[] = [
-	{ id: 'motor', name: 'Motor components', blurb: 'Plastic parts that keep AC/DC motors cool, insulated and protected.' },
-	{ id: 'pump', name: 'Pump & valve parts', blurb: 'Wear- and corrosion-resistant parts for pumps, valves and fluid handling.' },
+	{ id: 'motor', name: 'AC/DC motors & pump valve parts', blurb: 'Insulating motor parts, and wear- and corrosion-resistant parts for pumps and valves.' },
 	{ id: 'conveyor', name: 'Conveyor parts', blurb: 'Light, quiet, corrosion-resistant parts for material handling.' },
 	{ id: 'engineering', name: 'Engineering & automotive', blurb: 'Knobs, clips, covers and custom parts for machines and vehicles.' },
 	{ id: 'dmc', name: 'DMC/BMC articles', blurb: 'Heat-resistant, electrically insulating parts in dough and bulk moulding compounds.' },
@@ -20,17 +19,15 @@ export type Product = {
 };
 
 export const products: Product[] = [
-	// Motor components
+	// AC/DC motors & pump valve parts
 	{ name: 'Motor cooling fan blades', category: 'motor', desc: 'Lightweight, balanced fan blades that keep motors running cooler and quieter.' },
 	{ name: 'Terminal housings & covers', category: 'motor', desc: 'Housings and terminal covers that protect motor connections, made to a precise fit.' },
+	{ name: 'Pump impellers', category: 'motor', desc: 'Injection-moulded impellers with good balance and durability for efficient pumping.' },
 	{ name: 'Internal & end caps', category: 'motor', desc: 'Caps that close and protect motor assemblies, moulded to tight tolerances.' },
 	{ name: 'Mounting brackets', category: 'motor', desc: 'Rigid plastic brackets for mounting motor parts, lighter than metal equivalents.' },
 	{ name: 'Insulators & insulation parts', category: 'motor', desc: 'Heat-stable, electrically insulating components for safe motor operation.' },
-
-	// Pump & valve parts
-	{ name: 'Pump impellers', category: 'pump', desc: 'Injection-moulded impellers with good balance and durability for efficient pumping.' },
-	{ name: 'Pump casings', category: 'pump', desc: 'Custom-moulded casings that resist corrosion and fit precisely.' },
-	{ name: 'Valve parts', category: 'pump', desc: 'Precision valve components that resist corrosion in fluid systems.' },
+	{ name: 'Pump casings', category: 'motor', desc: 'Custom-moulded casings that resist corrosion and fit precisely.' },
+	{ name: 'Valve parts', category: 'motor', desc: 'Precision valve components that resist corrosion in fluid systems.' },
 
 	// Conveyor parts
 	{ name: 'HDPE idler rollers', category: 'conveyor', desc: 'Lightweight, corrosion-resistant rollers built for smooth rotation.' },
