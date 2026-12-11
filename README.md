@@ -12,7 +12,7 @@ Redesign and rebuild of [shivsagarenterprise.com](https://shivsagarenterprise.co
 | About | `src/pages/about.astro` | `/about-us/` |
 | Services | `src/pages/services/index.astro` | `/services/` |
 | 7 service pages | `src/pages/services/[slug].astro` + `src/data/services.ts` | `/service/…/` |
-| Products (20, filterable) | `src/pages/products.astro` + `src/data/products.ts` | `/shop/` |
+| Products (24, filterable) | `src/pages/products.astro` + `src/data/products.ts` | `/shop/` |
 | Industries | `src/pages/industries.astro` | (home page section) |
 | Blog + 9 posts | `src/pages/blog/` + `src/content/blog/*.md` | `/blog/`, `/2025/06/…/` |
 | Contact | `src/pages/contact.astro` | `/contact-us/` |
@@ -60,8 +60,8 @@ Search the code for `CONFIRM`:
 
 - **Factory location.** Settled: the site uses I-43, GIDC, V.U. Nagar, Anand, as in the old site's header and contact page. Some old blog posts and the terms (court jurisdiction) still say Ankleshwar; ask the owner whether those should change.
 - **Client count.** The old site says 100+ on the home and about pages but 450+ on the services page. Using 100+.
-- **Bakelite products.** Added on request; not on the old site. Confirm the parts list (switch & socket parts, terminal blocks, handles & knobs, insulators) and send a real photo to replace `src/assets/industries/bakelite.jpg`.
-- **DMC/BMC articles.** Added to Products on request; not on the old site. Confirm the four parts listed, and send a real photo: the home page card uses the Bakelite stand-in.
+- **Bakelite products.** Added on request to Industries and Products; not on the old site. Confirm the parts list (switch & socket parts, terminal blocks, handles & knobs, insulators) and send a real photo to replace `src/assets/industries/bakelite.jpg`.
+- **DMC/BMC articles.** Added to Products on request; not on the old site. Confirm the four parts listed, and send a real photo: the home page card uses a stand-in.
 - **Testimonials.** Three quotes (Rajesh Mehta, Sneha Kulkarni, Dinesh Iyer). Make sure these are real customers who agreed to be quoted.
 
 The original single-page design mockup is in `design/`.

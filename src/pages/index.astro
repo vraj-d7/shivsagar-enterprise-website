@@ -16,7 +16,7 @@ import heroPhoto from '../assets/home/hero-moulding.jpg';
 import servicePhoto from '../assets/home/service-mould.jpg';
 
 // Photo used for each product category card (files in src/assets/industries/).
-const catPhoto: Record<string, string> = { motor: 'motors', pump: 'pumps', conveyor: 'conveyors', engineering: 'automotive', dmc: 'bakelite' };
+const catPhoto: Record<string, string> = { motor: 'motors', pump: 'pumps', conveyor: 'conveyors', engineering: 'automotive', dmc: 'dmc', bakelite: 'bakelite' };
 const productCats = categories.map((c) => ({ ...c, items: products.filter((p) => p.category === c.id) }));
 ---
 <Layout>
@@ -162,7 +162,7 @@ const productCats = categories.map((c) => ({ ...c, items: products.filter((p) =>
 	.hs dd { margin: 0; font-size: 14px; color: var(--on-navy-2); }
 
 	/* What we make */
-	/* Five categories + the custom card = six cells: 3x2, then 2x3, then one column. */
+	/* Six categories fill the grid at 3 and 2 columns; the custom card runs full width below. */
 	.cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 	.cat { display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; transition: transform .25s, box-shadow .25s, border-color .25s; }
 	.cat:hover { transform: translateY(-5px); border-color: var(--blue); box-shadow: 0 24px 40px -28px rgba(15,42,74,.45); }
@@ -176,6 +176,7 @@ const productCats = categories.map((c) => ({ ...c, items: products.filter((p) =>
 	.cat li { display: flex; gap: 8px; align-items: center; }
 	.cat li::before { content: ""; width: 6px; height: 6px; border-radius: 2px; background: var(--blue); flex: none; }
 	.more { display: inline-flex; gap: 6px; align-items: center; font-weight: 700; font-size: 14px; color: var(--blue); }
+	.cat-custom { grid-column: 1 / -1; }
 	.cat-custom { background: var(--navy); border-color: var(--navy); color: var(--on-navy-2); justify-content: center; }
 	.cat-custom .eyebrow { color: var(--amber); }
 	.cat-custom h3 { color: #fff; font-size: 22px; margin-top: 10px; }

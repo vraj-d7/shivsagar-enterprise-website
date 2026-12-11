@@ -10,6 +10,7 @@ export const categories: Category[] = [
 	{ id: 'conveyor', name: 'Conveyor parts', blurb: 'Light, quiet, corrosion-resistant parts for material handling.' },
 	{ id: 'engineering', name: 'Engineering & automotive', blurb: 'Knobs, clips, covers and custom parts for machines and vehicles.' },
 	{ id: 'dmc', name: 'DMC/BMC articles', blurb: 'Heat-resistant, electrically insulating parts in dough and bulk moulding compounds.' },
+	{ id: 'bakelite', name: 'Bakelite articles', blurb: 'Rigid, heat-resistant parts that insulate well and keep their shape.' },
 ];
 
 export type Product = {
@@ -48,4 +49,10 @@ export const products: Product[] = [
 	{ name: 'Terminal blocks & boards', category: 'dmc', desc: 'Rigid DMC/BMC terminal blocks and boards that keep connections insulated and in place.' },
 	{ name: 'Busbar supports & insulators', category: 'dmc', desc: 'Strong, insulating DMC/BMC supports for busbars in panels and distribution boards.' },
 	{ name: 'Electrical enclosures & covers', category: 'dmc', desc: 'Durable DMC/BMC housings and covers that protect electrical equipment.' },
+
+	// Bakelite articles. CONFIRM: same parts as the Bakelite section on the Industries page; not on the old site.
+	{ name: 'Bakelite switch & socket parts', category: 'bakelite', desc: 'Insulating bodies and covers for electrical switches and sockets.' },
+	{ name: 'Bakelite terminal blocks', category: 'bakelite', desc: 'Heat-resistant terminal blocks that keep electrical connections insulated.' },
+	{ name: 'Bakelite handles & knobs', category: 'bakelite', desc: 'Rigid handles and knobs that resist heat, for appliances and machines.' },
+	{ name: 'Bakelite insulators', category: 'bakelite', desc: 'Moulded insulating parts for electrical and engineering equipment.' },
 ];
