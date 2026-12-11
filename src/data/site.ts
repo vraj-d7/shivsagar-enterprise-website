@@ -131,11 +131,3 @@ export const faq = [
 	{ q: 'Which industries do you serve?', a: 'We serve automotive, electric motors, industrial pumps, dairy processing and chemical handling, among others. Our components are used in critical assemblies across India and for export.' },
 	{ q: 'My industry or part isn’t listed. Can you still help?', a: 'Very likely. Our engineering team works closely with clients to understand the usage conditions and functional requirements of each part, so we can recommend the best materials and design tweaks. If you have a special component that needs moulding, chances are we can develop and produce it.' },
 ];
-
-// CONFIRM: these three testimonials are from the old site. Check with the owner that the people and companies
-// are real customers who agreed to be quoted before launch; remove any that aren't.
-export const testimonials = [
-	{ quote: "We've been sourcing idler rollers and custom components from Shiv Sagar Enterprise for over five years. Their injection-moulded parts consistently meet our specifications and perform reliably in our conveyor systems. Their understanding of material handling needs is top-notch.", name: 'Rajesh Mehta', role: 'Operations Manager, Apex Logistics Solutions' },
-	{ quote: 'What sets Shiv Sagar apart is their ability to customise parts for our electric motors. From precision fan blades to terminal housings, every component they supply fits perfectly and enhances our product efficiency. Truly a dependable manufacturing partner.', name: 'Sneha Kulkarni', role: 'R&D Head, VoltTech Motors Pvt. Ltd.' },
-	{ quote: 'In the dairy equipment sector, hygiene is everything — and Shiv Sagar delivers. Their food-grade plastic and rubber parts are durable, safe and easy to clean. Their team is responsive and always ready to adapt to our evolving needs.', name: 'Dinesh Iyer', role: 'Procurement Lead, MilkoPure Dairy Solutions' },
-];

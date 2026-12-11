@@ -24,7 +24,7 @@ Every old URL redirects to its new page (`public/_redirects`), so existing Googl
 
 ## Where to edit content
 
-- **Company details, stats, industries, materials, FAQ, testimonials:** `src/data/site.ts`
+- **Company details, stats, industries, materials, FAQ:** `src/data/site.ts`
 - **Services (all 7 pages):** `src/data/services.ts`
 - **Products:** `src/data/products.ts`. Each product's "Ask for a quote" button opens the contact form with the product already filled in.
 - **Blog posts:** one Markdown file each in `src/content/blog/`. To add a post, copy one, change the front matter, and put its image in `src/assets/blog/`.
@@ -62,6 +62,5 @@ Search the code for `CONFIRM`:
 - **Client count.** The old site says 100+ on the home and about pages but 450+ on the services page. Using 100+.
 - **Bakelite products.** Added on request to Industries and Products; not on the old site. Confirm the parts list (switch & socket parts, terminal blocks, handles & knobs, insulators) and send a real photo to replace `src/assets/industries/bakelite.jpg`.
 - **DMC/BMC articles.** Added to Products on request; not on the old site. Confirm the four parts listed, and send a real photo: the home page card uses a stand-in.
-- **Testimonials.** Three quotes (Rajesh Mehta, Sneha Kulkarni, Dinesh Iyer). Make sure these are real customers who agreed to be quoted.
 
 The original single-page design mockup is in `design/`.
