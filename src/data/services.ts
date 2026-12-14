@@ -29,7 +29,7 @@ export const services: Service[] = [
 		slug: 'injection-moulding',
 		oldPath: '/service/injection-molding/',
 		icon: 'inject',
-		title: 'Injection moulding',
+		title: 'Injection moulding articles',
 		short: 'Precision manufacturing of plastic parts on high-quality moulding machines, for industrial and custom applications.',
 		lead: true,
 		headline: 'Precision. Performance. Perfection.',
@@ -121,7 +121,7 @@ export const services: Service[] = [
 		slug: 'mould-design',
 		oldPath: '/service/mould-design/',
 		icon: 'tool',
-		title: 'Mould design',
+		title: 'Mould & tooling services / design',
 		short: 'High-performance mould designs that reduce waste, cut cycle times and keep quality consistent across every batch.',
 		headline: 'Innovative mould design for precision manufacturing',
 		intro: [
