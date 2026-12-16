@@ -16,6 +16,8 @@ import servicePhoto from '../assets/home/service-mould.jpg';
 
 // Photo used for each product category card (files in src/assets/industries/).
 const catPhoto: Record<string, string> = { motor: 'motors', conveyor: 'conveyors', engineering: 'automotive', dmc: 'dmc', bakelite: 'bakelite' };
+// Services listed in the home page's Services & support checklist (the full list is on /services/).
+const supportServices = services.filter((s) => !['ac-dc-motor-components', 'tooling', 'machining'].includes(s.slug));
 const productCats = categories.map((c) => ({ ...c, items: products.filter((p) => p.category === c.id) }));
 ---
 <Layout>
@@ -102,7 +104,7 @@ const productCats = categories.map((c) => ({ ...c, items: products.filter((p) =>
 				<h2>From mould design to finished part.</h2>
 				<p class="lede">One supplier for the whole job — so your part goes from drawing to delivery without being passed between vendors. Our team helps with material choice, mould design, trials and volume production.</p>
 				<ul class="checklist">
-					{services.map((s) => (
+					{supportServices.map((s) => (
 						<li><a href={`/services/${s.slug}/`}><Icon name="check" size={16} stroke={2.6} />{s.title}</a></li>
 					))}
 				</ul>
