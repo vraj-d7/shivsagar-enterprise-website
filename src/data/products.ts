@@ -1,6 +1,6 @@
 // Product catalogue for /products/. Every product here is one the old shivsagarenterprise.com says
 // Shiv Sagar makes (home page industries section, service pages and blog posts). All are made to the
-// customer's drawing or sample — there are no standard sizes or prices.
+// customer's drawing or sample; there are no standard sizes or prices.
 
 export type Category = {
 	id: string;

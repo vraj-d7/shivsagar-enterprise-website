@@ -17,7 +17,7 @@ const count = (g: (typeof groups)[number]) => (g.galleries ? allPhotos(g).length
 const total = groups.reduce((n, g) => n + count(g), 0);
 const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name)}#enquiry`;
 ---
-<Layout title="Products" description="Plastic injection-moulded and rubber products from Shiv Sagar Enterprise: motor lamination insulators, idler rollers, insert-moulded parts, DMC/BMC and Bakelite electrical parts and more — made to your drawing or sample.">
+<Layout title="Products" description="Plastic injection-moulded and rubber products from Shiv Sagar Enterprise: motor lamination insulators, idler rollers, insert-moulded parts, DMC/BMC and Bakelite electrical parts and more, made to your drawing or sample.">
 	<PageHero crumb="Products" eyebrow="What we make" lede="Plastic and rubber parts for motors, pumps, conveyors and engineering applications. Every part is made to your drawing or sample, in the material your application needs.">
 		Moulded parts, <span>made to order.</span>
 	</PageHero>
@@ -75,7 +75,7 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 				</section>
 			))}
 
-			<p class="empty" id="no-results" hidden>No products match that search. We make most parts to order — <a href="/contact/#enquiry">send us your drawing</a> and we'll tell you how we'd make it.</p>
+			<p class="empty" id="no-results" hidden>No products match that search. We make most parts to order, so <a href="/contact/#enquiry">send us your drawing</a> and we'll tell you how we'd make it.</p>
 
 			<div class="custom">
 				<div>

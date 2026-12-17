@@ -63,7 +63,7 @@ export const services: Service[] = [
 			'Custom solutions for diverse industries',
 			'Skilled technical team & continuous improvement',
 		],
-		whyBody: 'We combine decades of expertise with modern technology to deliver precision-moulded plastic parts. Our team is committed to quality, innovation and client satisfaction on every project, and our facility is equipped for scalable production — so you get reliable, cost-effective, customised injection moulding with timely delivery.',
+		whyBody: 'We combine decades of expertise with modern technology to deliver precision-moulded plastic parts. Our team is committed to quality, innovation and client satisfaction on every project, and our facility is equipped for scalable production, so you get reliable, cost-effective, customised injection moulding with timely delivery.',
 		faq: [
 			{ q: 'What materials can be used for injection moulding?', a: "We work with a wide range of thermoplastics such as polypropylene (PP), ABS, high-density polyethylene (HDPE), nylon (PA) and more, depending on your product's application and durability requirements." },
 			{ q: 'How long does the injection moulding process take?', a: 'Once the mould is ready, cycle times typically range from a few seconds to a couple of minutes per part. Total production time depends on the complexity, quantity and post-processing needs.' },
@@ -85,7 +85,7 @@ export const services: Service[] = [
 		sections: [
 			{
 				title: 'Customised solutions for diverse motor applications',
-				body: 'We make tailor-made plastic motor components for the automotive, electrical and consumer appliance sectors. Our customisation process accommodates unique dimensions, tolerances and performance criteria, so components fit seamlessly within your AC/DC motor systems — which is why OEMs and engineering firms trust us as a partner.',
+				body: 'We make tailor-made plastic motor components for the automotive, electrical and consumer appliance sectors. Our customisation process accommodates unique dimensions, tolerances and performance criteria, so components fit seamlessly within your AC/DC motor systems. That is why OEMs and engineering firms trust us as a partner.',
 			},
 			{
 				title: 'Quality, durability and cost-effective manufacturing',
@@ -104,7 +104,7 @@ export const services: Service[] = [
 		],
 		whyTitle: 'Why choose Shiv Sagar for motor components?',
 		why: ['Precision manufacturing', 'Superior quality materials', 'Custom design solutions', 'Advanced technology', 'Strict quality control', 'Expertise & experience', 'On-time delivery'],
-		whyBody: 'We combine precision engineering, advanced technology and premium materials to deliver superior motor components — customised, reliable, durable and delivered on time.',
+		whyBody: 'We combine precision engineering, advanced technology and premium materials to deliver superior motor components that are customised, reliable, durable and delivered on time.',
 		features: [
 			{ title: 'High precision and durability', body: 'Engineered with advanced moulding techniques, our components ensure an exact fit, superior strength and long-lasting performance in motor assemblies.' },
 			{ title: 'Excellent thermal and electrical resistance', body: 'Made from premium polymers, our parts withstand high temperatures and provide superior insulation for reliable motor operation.' },
@@ -146,10 +146,10 @@ export const services: Service[] = [
 		oldPath: '/service/toolingservices/',
 		icon: 'grid',
 		title: 'Tooling services',
-		short: 'Mould bases, cores, cavities, inserts and fixtures — precision tooling that forms the backbone of efficient production.',
+		short: 'Mould bases, cores, cavities, inserts and fixtures: precision tooling that forms the backbone of efficient production.',
 		headline: 'Precision tooling services for reliable manufacturing',
 		intro: [
-			'At Shiv Sagar Enterprise, we design and manufacture high-quality tooling that forms the backbone of efficient production. From mould bases and inserts to cores, cavities and precision components, our tooling ensures accuracy, durability and consistency — helping you achieve flawless results every time.',
+			'At Shiv Sagar Enterprise, we design and manufacture high-quality tooling that forms the backbone of efficient production. From mould bases and inserts to cores, cavities and precision components, our tooling ensures accuracy, durability and consistency, helping you achieve flawless results every time.',
 			'With advanced machinery and expert craftsmanship, we deliver tools that guarantee efficiency, a longer lifespan and superior product quality across industries.',
 		],
 		includesTitle: 'Our tooling services include',
@@ -178,7 +178,7 @@ export const services: Service[] = [
 		short: 'Plastic moulded around metal or other components for strong, integrated parts with less assembly.',
 		headline: 'High-strength insert moulding for complex applications',
 		intro: [
-			'Insert moulding at Shiv Sagar Enterprise combines plastic with metal or other components to create strong, reliable, integrated parts. The process reduces assembly time, improves durability and ensures precision for even the most complex designs — ideal for industries that demand both strength and efficiency.',
+			'Insert moulding at Shiv Sagar Enterprise combines plastic with metal or other components to create strong, reliable, integrated parts. The process reduces assembly time, improves durability and ensures precision for even the most complex designs. It is ideal for industries that demand both strength and efficiency.',
 		],
 		includesTitle: 'Our insert moulding services include',
 		includes: ['Custom insert integration', 'Precision engineering', 'Multi-material moulding', 'Prototype insert moulding', 'Small to large volume production', 'Complex geometries', 'Durability & performance'],
@@ -208,7 +208,7 @@ export const services: Service[] = [
 		includes: ['CNC milling & turning', 'Drilling & boring', 'Surface finishing', 'Custom part fabrication', 'Prototype machining', 'High-volume production', 'Tight-tolerance machining'],
 		whyTitle: 'Why choose Shiv Sagar for machining?',
 		why: ['Advanced CNC technology', 'Expert engineering team', 'Versatile capabilities', 'Superior accuracy', 'Quality control', 'Cost-effective solutions', 'Cross-industry experience'],
-		whyBody: "Machining is about more than shaping parts — it's about delivering precision, consistency and reliability. Our capabilities and team ensure every component adds value to your manufacturing process.",
+		whyBody: "Machining is about more than shaping parts. It's about delivering precision, consistency and reliability. Our capabilities and team ensure every component adds value to your manufacturing process.",
 		faq: [
 			{ q: 'What machining capabilities do you offer?', a: 'We provide CNC milling, turning, drilling, grinding and surface finishing for high-precision parts.' },
 			{ q: 'Can you handle custom machining projects?', a: 'Yes. Our team specialises in custom part fabrication tailored to your product and industry.' },
@@ -222,15 +222,15 @@ export const services: Service[] = [
 		oldPath: '/service/allied-services/',
 		icon: 'wrench',
 		title: 'Allied services',
-		short: 'Mould maintenance, ultrasonic welding, finishing and plastic part assembly — delivered ready to fit.',
-		headline: 'Beyond moulding — complete manufacturing support under one roof',
+		short: 'Mould maintenance, ultrasonic welding, finishing and plastic part assembly, delivered ready to fit.',
+		headline: 'Beyond moulding: complete manufacturing support under one roof',
 		intro: [
-			"At Shiv Sagar Enterprise, we don't just mould plastic — we offer a wide range of value-added allied services so your product is fully production-ready. From initial concept to final delivery, we support you with reliable, high-precision operations tailored to your requirements.",
+			"At Shiv Sagar Enterprise, we don't just mould plastic. We offer a wide range of value-added allied services so your product is fully production-ready. From initial concept to final delivery, we support you with reliable, high-precision operations tailored to your requirements.",
 		],
 		sections: [
 			{
 				title: 'What are allied services?',
-				body: 'Allied services are the complementary manufacturing and finishing processes that improve the quality, durability and usability of moulded plastic components — including mould maintenance, ultrasonic welding, part assembly and packaging. They ensure functional integrity, a good finish and seamless assembly of your products.',
+				body: 'Allied services are the complementary manufacturing and finishing processes that improve the quality, durability and usability of moulded plastic components, including mould maintenance, ultrasonic welding, part assembly and packaging. They ensure functional integrity, a good finish and seamless assembly of your products.',
 			},
 		],
 		includesTitle: 'Our allied service capabilities',
@@ -238,7 +238,7 @@ export const services: Service[] = [
 		industries: ['Automotive manufacturing', 'Consumer goods', 'Industrial equipment', 'Electronics & electricals', 'Medical & healthcare', 'Construction & engineering', 'Energy & chemicals'],
 		whyTitle: 'Why choose Shiv Sagar for allied services?',
 		why: ['Proven expertise', 'Customised approach', 'Modern technology', 'Quality assurance', 'Cost & time efficiency', 'Trusted partnership'],
-		whyBody: 'Allied services are more than add-ons — they are the backbone of a complete, production-ready solution. By integrating every process under one roof, we eliminate the need for multiple vendors, streamline communication and get your product to market faster.',
+		whyBody: 'Allied services are more than add-ons. They are the backbone of a complete, production-ready solution. By integrating every process under one roof, we eliminate the need for multiple vendors, streamline communication and get your product to market faster.',
 		features: [
 			{ title: 'End-to-end support', body: 'From initial design to final delivery, every process is streamlined to save you time and resources.' },
 			{ title: 'Precision & reliability', body: 'Advanced tools and expert teams ensure consistent quality and seamless execution across all stages.' },
@@ -246,7 +246,7 @@ export const services: Service[] = [
 		faq: [
 			{ q: 'What are allied services in manufacturing?', a: 'Allied services are the complementary processes that support plastic moulding, such as design, machining, finishing and assembly, ensuring the final product is production-ready.' },
 			{ q: 'Why are allied services important for my project?', a: 'They add value by improving product quality, functionality and durability while reducing errors, costs and lead times.' },
-			{ q: 'Do allied services cover only post-moulding processes?', a: 'No. They span the entire product lifecycle — from design and prototyping to machining, finishing and final delivery.' },
+			{ q: 'Do allied services cover only post-moulding processes?', a: 'No. They span the entire product lifecycle, from design and prototyping to machining, finishing and final delivery.' },
 			{ q: 'Can allied services be customised to my industry?', a: 'Yes. They adapt to automotive, engineering, consumer products and industrial applications.' },
 			{ q: 'How do allied services save time and cost?', a: 'By integrating all processes under one roof, they eliminate multiple vendors, streamline communication and accelerate time-to-market.' },
 		],

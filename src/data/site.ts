@@ -57,13 +57,13 @@ export const industries: Industry[] = [
 	{
 		id: 'pumps', tab: 'Pumps & fluid handling', title: 'Pumps & fluid handling',
 		intro: 'Wear- and corrosion-resistant parts for pumps and valves.',
-		body: 'We produce plastic pump components that meet rigorous fluid-industry standards. Our injection-moulded impellers offer excellent balance and durability for efficient pumping, while custom-moulded pump casings and valve parts deliver corrosion resistance and a precise fit. We also make the rubber parts pumps depend on — O-rings, seals and diaphragms — for leak-proof operation in water pumps, chemical pumps and agricultural sprayers.',
+		body: 'We produce plastic pump components that meet rigorous fluid-industry standards. Our injection-moulded impellers offer excellent balance and durability for efficient pumping, while custom-moulded pump casings and valve parts deliver corrosion resistance and a precise fit. We also make the rubber parts pumps depend on, such as O-rings, seals and diaphragms, for leak-proof operation in water pumps, chemical pumps and agricultural sprayers.',
 		parts: ['Impellers', 'Pump casings', 'Valve parts', 'O-rings & seals', 'Diaphragms'],
 	},
 	{
 		id: 'conveyors', tab: 'Conveyors', title: 'Material handling & conveyors',
 		intro: 'Low-friction, low-noise parts that keep materials moving.',
-		body: 'We manufacture durable idler rollers and other plastic conveyor components. Our HDPE and nylon idler rollers are lightweight, corrosion-resistant and built for smooth rotation — ideal for conveyor systems in factories, warehouses and food processing plants.',
+		body: 'We manufacture durable idler rollers and other plastic conveyor components. Our HDPE and nylon idler rollers are lightweight, corrosion-resistant and built for smooth rotation, ideal for conveyor systems in factories, warehouses and food processing plants.',
 		parts: ['HDPE idler rollers', 'Nylon idler rollers', 'Guides', 'Wear strips'],
 	},
 	{
@@ -80,8 +80,8 @@ export const industries: Industry[] = [
 	},
 	{
 		id: 'automotive', tab: 'Automotive & engineering', title: 'Automotive & engineering goods',
-		intro: 'Small parts with a big job — fit, finish and durability matter.',
-		body: 'We also serve the automotive, agriculture and general engineering sectors with high-quality moulded components. Our range includes precision plastic knobs, durable clips, functional housing covers and robust rubber bushings — made from high-grade materials to strict specifications for durability and reliability in use.',
+		intro: 'Small parts with a big job, where fit, finish and durability matter.',
+		body: 'We also serve the automotive, agriculture and general engineering sectors with high-quality moulded components. Our range includes precision plastic knobs, durable clips, functional housing covers and robust rubber bushings, made from high-grade materials to strict specifications for durability and reliability in use.',
 		parts: ['Plastic knobs', 'Clips', 'Housing covers', 'Rubber bushings'],
 	},
 	// CONFIRM: Bakelite isn't on the old site. Check the parts list with the owner, and swap in a real photo
@@ -89,7 +89,7 @@ export const industries: Industry[] = [
 	{
 		id: 'bakelite', tab: 'Bakelite products', title: 'Bakelite (phenolic) moulded parts',
 		intro: 'Heat-resistant, electrically insulating parts moulded in Bakelite.',
-		body: 'Bakelite is a thermoset plastic that stays rigid and keeps its shape at high temperatures, and it is an excellent electrical insulator. We mould Bakelite components for electrical, appliance and engineering applications where parts must withstand heat and insulate safely — made to your drawing or sample.',
+		body: 'Bakelite is a thermoset plastic that stays rigid and keeps its shape at high temperatures, and it is an excellent electrical insulator. We mould Bakelite components for electrical, appliance and engineering applications where parts must withstand heat and insulate safely, made to your drawing or sample.',
 		parts: ['Electrical switch & socket parts', 'Terminal blocks', 'Handles & knobs', 'Insulator parts', 'Custom parts to drawing'],
 	},
 ];
@@ -102,11 +102,11 @@ export const steps = [
 	{ title: 'Delivery', text: 'Finished, assembled if needed, and dispatched across India or for export.' },
 ];
 
-// "Why Shiv Sagar" — the old home page's highlights and the about page's "Why choose" points.
+// "Why Shiv Sagar": the old home page's highlights and the about page's "Why choose" points.
 export const why = [
 	{ title: 'Customers first', text: 'Your vision, our mould: we turn client ideas into reliable moulded products.' },
-	{ title: 'Delivery on time', text: 'High volume, high precision — consistently delivering precise, high-quality parts on time.' },
-	{ title: 'Versatile material expertise', text: 'A broad range of polymers and elastomers — PE, PP, ABS, nylon, EPDM, silicone and more — to suit each application.' },
+	{ title: 'Delivery on time', text: 'High volume and high precision, consistently delivering precise, high-quality parts on time.' },
+	{ title: 'Versatile material expertise', text: 'A broad range of polymers and elastomers, including PE, PP, ABS, nylon, EPDM and silicone, to suit each application.' },
 	{ title: 'Trusted craftsmanship', text: '25+ years of quality manufacturing that earns client confidence every day.' },
 	{ title: 'Precision in plastics, excellence in rubber', text: 'Skilled hands and sharp minds shaping every part with care.' },
 	{ title: 'Local roots, global reach', text: 'Serving clients across India, and fully equipped for international exports with reliable logistics.' },
@@ -116,11 +116,11 @@ export const why = [
 export const capacity = {
 	title: 'Manufacturing capacity & reliability',
 	lead: 'Quality and reliability are the cornerstones of our production philosophy. Partnering with Shiv Sagar Enterprise means reliable, on-time and in-full delivery.',
-	body: 'Our facility is equipped with high-capacity production systems and streamlined lean processes. With numerous injection moulding machines, we produce over 40,000 plastic parts daily — so we can handle large-volume orders and fast-turnaround projects without compromising on quality.',
+	body: 'Our facility is equipped with high-capacity production systems and streamlined lean processes. With numerous injection moulding machines, we produce over 40,000 plastic parts daily, so we can handle large-volume orders and fast-turnaround projects without compromising on quality.',
 	points: [
 		{ title: 'Modern machinery', text: 'High-precision injection moulding machines with ancillary equipment like dryers, loaders and chillers to keep production conditions optimal, run by experienced operators.' },
 		{ title: 'Consistent processes', text: 'Over 25 years we have fine-tuned our moulding processes. Once your mould is in production, you get a steady supply of parts that do not deviate from the approved sample.' },
-		{ title: 'On-time delivery', text: 'A streamlined workflow and ample capacity mean we meet schedules — whether you need a few hundred pieces or a hundred thousand.' },
+		{ title: 'On-time delivery', text: 'A streamlined workflow and ample capacity mean we meet schedules, whether you need a few hundred pieces or a hundred thousand.' },
 		{ title: 'Stringent quality control', text: 'From incoming raw material inspection to in-process checks and final testing, our QA team uses calibrated instruments to verify dimensions, tolerances and performance.' },
 	],
 };
