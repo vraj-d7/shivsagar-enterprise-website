@@ -11,7 +11,21 @@ export type Category = {
 };
 
 export const categories: Category[] = [
-	{ id: 'motor', name: 'AC/DC motors & pump valve parts', blurb: 'Insulating motor parts, and wear- and corrosion-resistant parts for pumps and valves.' },
+	{
+		id: 'motor',
+		name: 'Different types of lamination',
+		blurb: 'Moulded insulation for motor stator laminations, in a range of shapes and sizes.',
+		// Photos supplied by the client (Dec 2026).
+		gallery: [
+			{ file: 'lamination-01.jpg', alt: 'Flat lamination insulator with radial fingers and a centre hole' },
+			{ file: 'lamination-02.jpg', alt: 'Lamination insulator with radial fingers and a raised centre sleeve' },
+			{ file: 'lamination-03.jpg', alt: 'Cream lamination insulator with radial fingers and a tall centre sleeve' },
+			{ file: 'lamination-04.jpg', alt: 'Flat lamination insulator with evenly spaced radial fingers' },
+			{ file: 'lamination-05.jpg', alt: 'Lamination insulator with radial fingers and a raised centre ring' },
+			{ file: 'lamination-06.jpg', alt: 'Small lamination insulator with radial fingers and a centre sleeve' },
+			{ file: 'lamination-07.jpg', alt: 'Open-centre lamination insulator ring with radial fingers' },
+		],
+	},
 	{ id: 'conveyor', name: 'Conveyor parts', blurb: 'Light, quiet, corrosion-resistant parts for material handling.' },
 	{ id: 'engineering', name: 'Moulded insert parts', blurb: 'Knobs, clips, covers and custom parts for machines and vehicles.' },
 	{
@@ -39,16 +53,6 @@ export type Product = {
 };
 
 export const products: Product[] = [
-	// AC/DC motors & pump valve parts
-	{ name: 'Motor cooling fan blades', category: 'motor', desc: 'Lightweight, balanced fan blades that keep motors running cooler and quieter.' },
-	{ name: 'Terminal housings & covers', category: 'motor', desc: 'Housings and terminal covers that protect motor connections, made to a precise fit.' },
-	{ name: 'Pump impellers', category: 'motor', desc: 'Injection-moulded impellers with good balance and durability for efficient pumping.' },
-	{ name: 'Internal & end caps', category: 'motor', desc: 'Caps that close and protect motor assemblies, moulded to tight tolerances.' },
-	{ name: 'Mounting brackets', category: 'motor', desc: 'Rigid plastic brackets for mounting motor parts, lighter than metal equivalents.' },
-	{ name: 'Insulators & insulation parts', category: 'motor', desc: 'Heat-stable, electrically insulating components for safe motor operation.' },
-	{ name: 'Pump casings', category: 'motor', desc: 'Custom-moulded casings that resist corrosion and fit precisely.' },
-	{ name: 'Valve parts', category: 'motor', desc: 'Precision valve components that resist corrosion in fluid systems.' },
-
 	// Conveyor parts
 	{ name: 'HDPE idler rollers', category: 'conveyor', desc: 'Lightweight, corrosion-resistant rollers built for smooth rotation.' },
 	{ name: 'Nylon idler rollers', category: 'conveyor', desc: 'Tough, wear-resistant rollers for heavier conveyor duty.' },

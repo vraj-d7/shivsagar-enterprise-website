@@ -15,7 +15,7 @@ import heroPhoto from '../assets/home/hero-moulding.jpg';
 import servicePhoto from '../assets/home/service-mould.jpg';
 
 // Photo used for each product category card (files in src/assets/industries/).
-const catPhoto: Record<string, string> = { motor: 'motors', conveyor: 'conveyors', engineering: 'automotive', dmc: 'dmc', bakelite: 'bakelite' };
+const catPhoto: Record<string, string> = { motor: 'lamination', conveyor: 'conveyors', engineering: 'automotive', dmc: 'dmc', bakelite: 'bakelite' };
 // Services listed in the home page's Services & support checklist (the full list is on /services/).
 const supportServices = services.filter((s) => !['ac-dc-motor-components', 'tooling', 'machining'].includes(s.slug));
 const productCats = categories.map((c) => ({ ...c, items: products.filter((p) => p.category === c.id) }));
