@@ -9,7 +9,7 @@ import Why from '../components/Why.astro';
 import Enquiry from '../components/Enquiry.astro';
 import { site, stats } from '../data/site';
 import { services } from '../data/services';
-import { categories, products } from '../data/products';
+import { allPhotos, categories, products } from '../data/products';
 import { Picture } from 'astro:assets';
 import heroPhoto from '../assets/home/hero-moulding.jpg';
 import servicePhoto from '../assets/home/service-mould.jpg';
@@ -73,7 +73,7 @@ const productCats = categories.map((c) => ({ ...c, items: products.filter((p) =>
 							<h3>{c.name}</h3>
 							<p>{c.blurb}</p>
 							{c.items.length > 0 && <ul>{c.items.slice(0, 3).map((p) => <li>{p.name}</li>)}</ul>}
-							<span class="more">{c.gallery ? `View ${c.gallery.length} photos` : `View ${c.items.length} products`} <Icon name="arrow" size={15} stroke={2.4} /></span>
+							<span class="more">{c.galleries ? `View ${allPhotos(c).length} photos` : `View ${c.items.length} products`} <Icon name="arrow" size={15} stroke={2.4} /></span>
 						</div>
 					</a>
 				))}

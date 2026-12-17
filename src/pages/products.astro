@@ -6,14 +6,14 @@ import Enquiry from '../components/Enquiry.astro';
 import ScrollRow from '../components/ScrollRow.astro';
 import { Picture } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import { categories, products } from '../data/products';
+import { allPhotos, categories, products } from '../data/products';
 
 const photos = import.meta.glob<{ default: ImageMetadata }>('../assets/products/*/*.jpg', { eager: true });
 const photo = (cat: string, file: string) => photos[`../assets/products/${cat}/${file}`]?.default;
 
 const groups = categories.map((c) => ({ ...c, items: products.filter((p) => p.category === c.id) }));
 // A tab shows either product cards or, for gallery tabs, photos.
-const count = (g: (typeof groups)[number]) => g.gallery?.length ?? g.items.length;
+const count = (g: (typeof groups)[number]) => (g.galleries ? allPhotos(g).length : g.items.length);
 const total = groups.reduce((n, g) => n + count(g), 0);
 const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name)}#enquiry`;
 ---
@@ -45,16 +45,20 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 						<h2 id={`h-${g.id}`}>{g.name}</h2>
 						<p>{g.blurb}</p>
 					</div>
-					{g.gallery ? (
+					{g.galleries ? (
 						<Fragment>
-							{g.galleryTitle && <h3 class="gallery-title">{g.galleryTitle}</h3>}
-							<ul class="grid shots">
-								{g.gallery.map((s) => (
-									<li class="card shot" data-search={`${g.name} ${g.galleryTitle ?? ''} ${s.alt}`.toLowerCase()}>
-										<Picture formats={['avif', 'webp']} quality={60} src={photo(g.id, s.file)!} alt={s.alt} widths={[320, 640]} sizes="(max-width: 560px) 100vw, (max-width: 860px) 50vw, 300px" loading="lazy" />
-									</li>
-								))}
-							</ul>
+							{g.galleries.map((set) => (
+								<div class="photo-set" data-set>
+									{set.title && <h3 class="gallery-title">{set.title}</h3>}
+									<ul class="grid shots">
+										{set.photos.map((s) => (
+											<li class="card shot" data-search={`${g.name} ${set.title ?? ''} ${s.alt}`.toLowerCase()}>
+												<Picture formats={['avif', 'webp']} quality={60} src={photo(g.id, s.file)!} alt={s.alt} widths={[320, 640]} sizes="(max-width: 560px) 100vw, (max-width: 860px) 50vw, 300px" loading="lazy" />
+											</li>
+										))}
+									</ul>
+								</div>
+							))}
 							<a class="ask gallery-ask" href={quoteHref(g.name)}>Ask for a quote on {g.name} <Icon name="arrow" size={15} stroke={2.4} /></a>
 						</Fragment>
 					) : (
@@ -103,6 +107,8 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 				c.hidden = !ok;
 				if (ok) inGroup++;
 			});
+			// Hide a photo set's subheading when search leaves none of its photos.
+			g.querySelectorAll<HTMLElement>('[data-set]').forEach((s) => (s.hidden = !s.querySelector('[data-search]:not([hidden])')));
 			g.hidden = inGroup === 0;
 			shown += inGroup;
 		});
@@ -172,6 +178,7 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 	.shot { padding: 0; overflow: hidden; aspect-ratio: 1; background: #fff; }
 	.shot :global(img) { display: block; width: 100%; height: 100%; object-fit: contain; }
 	.gallery-title { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 16px; }
+	.photo-set + .photo-set { margin-top: 40px; }
 	.gallery-ask { border-top: 0; padding-top: 0; margin-top: 18px; }
 	@media (max-width: 1150px) { .grid { grid-template-columns: repeat(3, 1fr); } }
 	@media (max-width: 860px) {
