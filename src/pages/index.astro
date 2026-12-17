@@ -72,8 +72,8 @@ const productCats = categories.map((c) => ({ ...c, items: products.filter((p) =>
 						<div class="cat-body">
 							<h3>{c.name}</h3>
 							<p>{c.blurb}</p>
-							<ul>{c.items.slice(0, 3).map((p) => <li>{p.name}</li>)}</ul>
-							<span class="more">View {c.items.length} products <Icon name="arrow" size={15} stroke={2.4} /></span>
+							{c.items.length > 0 && <ul>{c.items.slice(0, 3).map((p) => <li>{p.name}</li>)}</ul>}
+							<span class="more">{c.gallery ? `View ${c.gallery.length} photos` : `View ${c.items.length} products`} <Icon name="arrow" size={15} stroke={2.4} /></span>
 						</div>
 					</a>
 				))}

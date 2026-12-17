@@ -2,13 +2,33 @@
 // Shiv Sagar makes (home page industries section, service pages and blog posts). All are made to the
 // customer's drawing or sample — there are no standard sizes or prices.
 
-export type Category = { id: string; name: string; blurb: string };
+export type Category = {
+	id: string;
+	name: string;
+	blurb: string;
+	/** Show photos (files in src/assets/products/<id>/) instead of product cards. */
+	gallery?: { file: string; alt: string }[];
+};
 
 export const categories: Category[] = [
 	{ id: 'motor', name: 'AC/DC motors & pump valve parts', blurb: 'Insulating motor parts, and wear- and corrosion-resistant parts for pumps and valves.' },
 	{ id: 'conveyor', name: 'Conveyor parts', blurb: 'Light, quiet, corrosion-resistant parts for material handling.' },
 	{ id: 'engineering', name: 'Moulded insert parts', blurb: 'Knobs, clips, covers and custom parts for machines and vehicles.' },
-	{ id: 'dmc', name: 'DMC/BMC articles', blurb: 'Heat-resistant, electrically insulating parts in dough and bulk moulding compounds.' },
+	{
+		id: 'dmc',
+		name: 'DMC/BMC articles',
+		blurb: 'Heat-resistant, electrically insulating parts in dough and bulk moulding compounds.',
+		// Photos supplied by the client (Dec 2026).
+		gallery: [
+			{ file: 'dmc-01.jpg', alt: 'DMC/BMC insulating ring with four raised mounting pads' },
+			{ file: 'dmc-02.jpg', alt: 'Square DMC/BMC terminal block with two threaded studs' },
+			{ file: 'dmc-03.jpg', alt: 'Split round DMC/BMC flange with mounting slots and holes' },
+			{ file: 'dmc-04.jpg', alt: 'Rectangular DMC/BMC terminal plate with four studs' },
+			{ file: 'dmc-05.jpg', alt: 'DMC/BMC flange ring with four raised bosses' },
+			{ file: 'dmc-06.jpg', alt: 'DMC/BMC ring with four curved mounting pads' },
+			{ file: 'dmc-07.jpg', alt: 'DMC/BMC flange ring with two mounting blocks and side slots' },
+		],
+	},
 	{ id: 'bakelite', name: 'Bakelite articles', blurb: 'Rigid, heat-resistant parts that insulate well and keep their shape.' },
 ];
 
@@ -41,11 +61,6 @@ export const products: Product[] = [
 	{ name: 'Housing covers', category: 'engineering', desc: 'Functional covers and housings moulded to your design.' },
 	{ name: 'Insert-moulded parts', category: 'engineering', desc: 'Plastic moulded around metal inserts for one strong, integrated part.' },
 
-	// DMC/BMC articles. CONFIRM: added on request; not on the old site, so check this list with the owner.
-	{ name: 'Switchgear components', category: 'dmc', desc: 'DMC/BMC parts for switches and breakers that insulate and hold their shape under heat.' },
-	{ name: 'Terminal blocks & boards', category: 'dmc', desc: 'Rigid DMC/BMC terminal blocks and boards that keep connections insulated and in place.' },
-	{ name: 'Busbar supports & insulators', category: 'dmc', desc: 'Strong, insulating DMC/BMC supports for busbars in panels and distribution boards.' },
-	{ name: 'Electrical enclosures & covers', category: 'dmc', desc: 'Durable DMC/BMC housings and covers that protect electrical equipment.' },
 
 	// Bakelite articles. CONFIRM: same parts as the Bakelite section on the Industries page; not on the old site.
 	{ name: 'Bakelite switch & socket parts', category: 'bakelite', desc: 'Insulating bodies and covers for electrical switches and sockets.' },

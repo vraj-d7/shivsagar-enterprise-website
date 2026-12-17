@@ -4,9 +4,17 @@ import PageHero from '../components/PageHero.astro';
 import Icon from '../components/Icon.astro';
 import Enquiry from '../components/Enquiry.astro';
 import ScrollRow from '../components/ScrollRow.astro';
+import { Picture } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import { categories, products } from '../data/products';
 
+const photos = import.meta.glob<{ default: ImageMetadata }>('../assets/products/*/*.jpg', { eager: true });
+const photo = (cat: string, file: string) => photos[`../assets/products/${cat}/${file}`]?.default;
+
 const groups = categories.map((c) => ({ ...c, items: products.filter((p) => p.category === c.id) }));
+// A tab shows either product cards or, for gallery tabs, photos.
+const count = (g: (typeof groups)[number]) => g.gallery?.length ?? g.items.length;
+const total = groups.reduce((n, g) => n + count(g), 0);
 const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name)}#enquiry`;
 ---
 <Layout title="Products" description="Plastic injection-moulded and rubber products from Shiv Sagar Enterprise: motor fan blades and housings, pump impellers, idler rollers, valve parts, DMC/BMC and Bakelite electrical parts, knobs, clips and more — made to your drawing or sample.">
@@ -18,8 +26,8 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 		<div class="wrap tb">
 			<ScrollRow label="categories">
 				<div class="chips" role="group" aria-label="Filter by category" data-scroll>
-					<button type="button" aria-pressed="true" data-cat="">All <span>{products.length}</span></button>
-					{groups.map((g) => <button type="button" aria-pressed="false" data-cat={g.id}>{g.name} <span>{g.items.length}</span></button>)}
+					<button type="button" aria-pressed="true" data-cat="">All <span>{total}</span></button>
+					{groups.map((g) => <button type="button" aria-pressed="false" data-cat={g.id}>{g.name} <span>{count(g)}</span></button>)}
 				</div>
 			</ScrollRow>
 			<label class="search">
@@ -37,6 +45,18 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 						<h2 id={`h-${g.id}`}>{g.name}</h2>
 						<p>{g.blurb}</p>
 					</div>
+					{g.gallery ? (
+						<Fragment>
+							<ul class="grid shots">
+								{g.gallery.map((s) => (
+									<li class="card shot" data-search={`${g.name} ${s.alt}`.toLowerCase()}>
+										<Picture formats={['avif', 'webp']} quality={60} src={photo(g.id, s.file)!} alt={s.alt} widths={[320, 640]} sizes="(max-width: 560px) 100vw, (max-width: 860px) 50vw, 300px" loading="lazy" />
+									</li>
+								))}
+							</ul>
+							<a class="ask gallery-ask" href={quoteHref(g.name)}>Ask for a quote on {g.name} <Icon name="arrow" size={15} stroke={2.4} /></a>
+						</Fragment>
+					) : (
 					<ul class="grid">
 						{g.items.map((p) => (
 							<li class="card" data-search={`${p.name} ${p.desc} ${g.name}`.toLowerCase()}>
@@ -46,6 +66,7 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 							</li>
 						))}
 					</ul>
+					)}
 				</section>
 			))}
 
@@ -146,6 +167,10 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 	.custom { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; background: var(--navy); color: var(--on-navy-2); border-radius: 20px; padding: 40px; margin-top: 64px; }
 	.custom h2 { color: #fff; margin: 0; font-size: clamp(24px, 3vw, 32px); }
 	.custom p { margin: 10px 0 0; max-width: 620px; }
+	/* Photo tiles (gallery tabs): square, product shown whole on white. */
+	.shot { padding: 0; overflow: hidden; aspect-ratio: 1; background: #fff; }
+	.shot :global(img) { display: block; width: 100%; height: 100%; object-fit: contain; }
+	.gallery-ask { border-top: 0; padding-top: 0; margin-top: 18px; }
 	@media (max-width: 1150px) { .grid { grid-template-columns: repeat(3, 1fr); } }
 	@media (max-width: 860px) {
 		.toolbar { top: 72px; }
