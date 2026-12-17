@@ -7,14 +7,16 @@ export type Category = {
 	name: string;
 	blurb: string;
 	/** Show photos (files in src/assets/products/<id>/) instead of product cards. */
+	galleryTitle?: string;
 	gallery?: { file: string; alt: string }[];
 };
 
 export const categories: Category[] = [
 	{
 		id: 'motor',
-		name: 'Different types of lamination',
-		blurb: 'Moulded insulation for motor stator laminations, in a range of shapes and sizes.',
+		name: 'AC/DC motors & pump valve parts',
+		blurb: 'Insulating motor parts, and wear- and corrosion-resistant parts for pumps and valves.',
+		galleryTitle: 'Different types of lamination',
 		// Photos supplied by the client (Dec 2026).
 		gallery: [
 			{ file: 'lamination-01.jpg', alt: 'Flat lamination insulator with radial fingers and a centre hole' },

@@ -47,9 +47,10 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 					</div>
 					{g.gallery ? (
 						<Fragment>
+							{g.galleryTitle && <h3 class="gallery-title">{g.galleryTitle}</h3>}
 							<ul class="grid shots">
 								{g.gallery.map((s) => (
-									<li class="card shot" data-search={`${g.name} ${s.alt}`.toLowerCase()}>
+									<li class="card shot" data-search={`${g.name} ${g.galleryTitle ?? ''} ${s.alt}`.toLowerCase()}>
 										<Picture formats={['avif', 'webp']} quality={60} src={photo(g.id, s.file)!} alt={s.alt} widths={[320, 640]} sizes="(max-width: 560px) 100vw, (max-width: 860px) 50vw, 300px" loading="lazy" />
 									</li>
 								))}
@@ -170,6 +171,7 @@ const quoteHref = (name: string) => `/contact/?product=${encodeURIComponent(name
 	/* Photo tiles (gallery tabs): square, product shown whole on white. */
 	.shot { padding: 0; overflow: hidden; aspect-ratio: 1; background: #fff; }
 	.shot :global(img) { display: block; width: 100%; height: 100%; object-fit: contain; }
+	.gallery-title { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 16px; }
 	.gallery-ask { border-top: 0; padding-top: 0; margin-top: 18px; }
 	@media (max-width: 1150px) { .grid { grid-template-columns: repeat(3, 1fr); } }
 	@media (max-width: 860px) {
